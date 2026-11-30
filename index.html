@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -6,47 +7,91 @@
 <title>Umar DJ SMM Panel</title>
 <style>
 *{box-sizing:border-box}
-body{margin:0;font-family:Arial,sans-serif;background:#0b1020;color:white}
-header{padding:20px;background:#151d32;display:flex;justify-content:space-between;align-items:center}
-.logo{font-size:21px;font-weight:bold;color:#38d9a9}
-.hero{text-align:center;padding:65px 20px 45px}
-.hero h1{font-size:36px;margin:10px 0;color:white}
-.hero h1 span{color:#38d9a9}
-.hero p{color:#c2c9d6;line-height:1.7}
-.btn{display:inline-block;background:#38d9a9;color:#07121a;padding:14px 25px;border-radius:8px;text-decoration:none;font-weight:bold;margin-top:15px}
-section{padding:25px 18px}
-h2{text-align:center;color:#38d9a9}
-.services{display:grid;grid-template-columns:1fr 1fr;gap:14px}
-.card{background:#18233a;padding:20px 12px;border-radius:12px;text-align:center;border:1px solid #293751}
-.card h3{font-size:16px}
-.card p{font-size:13px;color:#b8c4d5}
-footer{text-align:center;padding:25px;color:#aab4c5;background:#151d32}
+body{margin:0;font-family:Arial,sans-serif;background:#0b1120;color:white}
+header{background:#111a2e;padding:20px;text-align:center;border-bottom:1px solid #26334d}
+header h2{margin:0;color:#38bdf8}
+.hero{text-align:center;padding:45px 20px}
+.hero h1{font-size:32px}
+.hero span{color:#38bdf8}
+.hero p{color:#b8c4d9;line-height:1.6}
+.card{background:#151f33;margin:18px;padding:22px;border-radius:15px;border:1px solid #26334d}
+.card h2{color:#38bdf8}
+label{display:block;margin:15px 0 8px}
+input,select{width:100%;padding:13px;border-radius:8px;border:1px solid #34445e;background:#0b1120;color:white}
+button{width:100%;padding:14px;border:0;border-radius:8px;background:#38bdf8;color:#07111f;font-weight:bold;font-size:16px;margin-top:18px}
+.services{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.service{background:#1c2941;padding:16px;border-radius:12px;text-align:center}
+.service h3{font-size:16px;color:#38bdf8}
+footer{text-align:center;padding:25px;color:#9caec9}
 </style>
 </head>
 <body>
+
 <header>
-<div class="logo">UMAR DJ</div>
-<div>SMM PANEL</div>
+<h2>Umar DJ SMM Panel</h2>
 </header>
+
 <div class="hero">
-<p>WELCOME TO UMAR DJ SMM PANEL</p>
-<h1>Grow Your <span>Social Media</span></h1>
-<p>Discover social media marketing services for your brand and business.</p>
-<a class="btn" href="#services">Explore Services</a>
+<h1>Welcome to <span>Umar DJ</span></h1>
+<p>Your Social Media Marketing Service Dashboard</p>
 </div>
-<section id="services">
+
+<div class="card">
 <h2>Our Services</h2>
 <div class="services">
-<div class="card"><h3>📱 Instagram</h3><p>Instagram promotion services</p></div>
-<div class="card"><h3>▶️ YouTube</h3><p>YouTube content promotion</p></div>
-<div class="card"><h3>🎵 TikTok</h3><p>TikTok content promotion</p></div>
-<div class="card"><h3>📘 Facebook</h3><p>Facebook page promotion</p></div>
+<div class="service">
+<h3>Instagram</h3>
+<p>Marketing Services</p>
 </div>
-</section>
+<div class="service">
+<h3>YouTube</h3>
+<p>Marketing Services</p>
+</div>
+<div class="service">
+<h3>TikTok</h3>
+<p>Marketing Services</p>
+</div>
+<div class="service">
+<h3>Facebook</h3>
+<p>Marketing Services</p>
+</div>
+</div>
+</div>
+
+<div class="card">
+<h2>Demo Order Form</h2>
+<label>Select Platform</label>
+<select id="platform">
+<option>Instagram</option>
+<option>YouTube</option>
+<option>TikTok</option>
+<option>Facebook</option>
+</select>
+
+<label>Service Name</label>
+<input id="service" placeholder="Enter service name">
+
+<label>Link</label>
+<input id="link" placeholder="Enter your public link">
+
+<label>Quantity</label>
+<input id="quantity" type="number" placeholder="Enter quantity">
+
+<button onclick="demoOrder()">Submit Demo Order</button>
+<p id="message"></p>
+</div>
+
 <footer>
-<p>UMAR DJ SMM PANEL</p>
-<p>Quality Marketing Services</p>
-<p>© 2026 Umar DJ. All rights reserved.</p>
+<p>Umar DJ SMM Panel</p>
+<p>Demo Website</p>
 </footer>
+
+<script>
+function demoOrder(){
+document.getElementById('message').innerText=
+"Demo only: No real order has been placed.";
+}
+</script>
+
 </body>
 </html>
